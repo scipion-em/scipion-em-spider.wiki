@@ -1,13 +1,14 @@
 To install and use SPIDER with MPI:
 
-1. download and install PGI compiler from https://www.pgroup.com/products/community.htm. Do not forget to install openmpi component included into the distribution.
-2. modify the following lines in _spider/src/Makefile_linux_mpi_opt64_
+1. Download and install PGI compiler from https://www.pgroup.com/products/community.htm. Do not forget to install openmpi component included into the distribution.
+2. Modify the following lines in _spider/src/Makefile_linux_mpi_opt64_
 ```
 COMP    = /home/azazello/soft/pgilinux-2018-184/linux86-64/2018/mpi/openmpi-2.1.2/bin/mpif90 -I /home/azazello/soft/pgilinux-2018-184/linux86-64/2018/mpi/openmpi-2.1.2/include
 FFTWLIBDIR = ../../../../lib
 MPILIBDIR = /home/azazello/soft/pgilinux-2018-184/linux86-64/2018/mpi/openmpi-2.1.2/lib
 ```
 Now it will use openmpi and the compiler from PGI, but fftw from scipion libs
+
 3. Add pgfortran and libs to env:
 ```
 export LD_LIBRARY_PATH="/home/azazello/soft/pgilinux-2018-184/linux86-64/18.4/lib:${LD_LIBRARY_PATH}"
