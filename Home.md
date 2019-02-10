@@ -19,6 +19,7 @@ In 2018 the plugin was updated to support the latest (at that moment) SPIDER ver
 ## Protocols
 
 ### [Align AP SR](SpiderProtAlignAPSR)
+### [Align pairwise](SpiderProtAlignPairwise)
 ...
 
 ## References
