@@ -18,11 +18,14 @@ In 2018 the plugin was updated to support the latest (at that moment) SPIDER ver
 
 ## Protocols
 
-* ### [Align AP SR](SpiderProtAlignAPSR)
-* ### [Align pairwise](SpiderProtAlignPairwise)
-* ### [CA PCA](SpiderProtCAPCA)
-* ### [Classification protocols: Diday, K-means, Ward](SpiderProtClassify)
-...
+* [Align AP SR](SpiderProtAlignAPSR)
+* [Align pairwise](SpiderProtAlignPairwise)
+* [CA PCA](SpiderProtCAPCA)
+* [Classification protocols: Diday, K-means, Ward](SpiderProtClassify)
+* Custom 2D mask
+* Filter particles
+* Reconstruct Fourier
+* Refinement
 
 ## References
 1.  J. Frank et al. (1996). SPIDER and WEB: Processing and visualization of images in 3D electron microscopy and related fields. JSB. 116: 190-199.
