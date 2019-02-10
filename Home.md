@@ -21,6 +21,7 @@ In 2018 the plugin was updated to support the latest (at that moment) SPIDER ver
 * ### [Align AP SR](SpiderProtAlignAPSR)
 * ### [Align pairwise](SpiderProtAlignPairwise)
 * ### [CA PCA](SpiderProtCAPCA)
+* ### [Classification protocols: Diday, K-means, Ward](SpiderProtClassify)
 ...
 
 ## References
