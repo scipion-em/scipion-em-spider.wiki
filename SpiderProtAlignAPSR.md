@@ -9,6 +9,7 @@ The main part of the procedure brings two objects into register. This is achieve
 There are only few parameters to choose (fig. 1). Input particles should have positive contrast, i.e. objects should be bright on the dark background. You have to decide the limits of integration for the rotational search (in terms of inside and outside rings). The outer radius has to correspond to the particle size. To avoid oversampling (and thus the relatively large error of interpolation) an inner radius of 5 px was found to be sufficient for all practical purposes.
 
 <img src="images/01.SpiderProtAlignAPSR.png" width=500>
+
 Fig. 1. GUI input form of the spider - align ap sr protocol.
 
 ## Analyzing results
