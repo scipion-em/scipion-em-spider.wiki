@@ -2,7 +2,23 @@ This plugin provide wrappers around several programs of [SPIDER](https://spider.
 
 ## Installation
 
-You will need to use [2.0](https://github.com/I2PC/scipion/releases/tag/v2.0) version of Scipion to be able to run these protocols. Default installation path assumed is `software/em/spider-24.03`, if you want to change it, set *SPIDER_HOME* in `scipion.conf` file to the folder where the SPIDER is installed. Additional information about using SPIDER with MPI can be found on a separate [page](How-to-Install-MPI). To check the installation, simply run one of the following Scipion tests:
+You will need to use [2.0](https://github.com/I2PC/scipion/releases/tag/v2.0) version of Scipion to be able to run these protocols. To install the plugin, you have two options:
+
+   a) Stable version
+   ```
+   scipion installp -p scipion-em-spider
+   ```
+   b) Developer's version
+   * download repository 
+   ```
+    git clone https://github.com/scipion-em/scipion-em-spider.git
+   ```
+   * install 
+   ```
+    scipion installp -p path_to_scipion-em-spider --devel
+   ```
+SPIDER binaries will be installed automatically with the plugin, but you can also link an existing installation. 
+Default installation path assumed is `software/em/spider-24.03`, if you want to change it, set *SPIDER_HOME* in `scipion.conf` file to the folder where the SPIDER is installed. Additional information about using SPIDER with MPI can be found on a separate [page](How-to-Install-MPI). To check the installation, simply run one of the following Scipion tests:
 ```
 scipion test spider.tests.test_protocols_spider_reconstruct.TestSpiderReconstruct
 scipion test spider.tests.test_protocols_spider_align.TestSpiderAlign
