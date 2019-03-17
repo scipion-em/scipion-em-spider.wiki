@@ -18,7 +18,7 @@ You will need to use [2.0](https://github.com/I2PC/scipion/releases/tag/v2.0) ve
     scipion installp -p path_to_scipion-em-spider --devel
    ```
 SPIDER binaries will be installed automatically with the plugin, but you can also link an existing installation. 
-Default installation path assumed is `software/em/spider-24.03`, if you want to change it, set *SPIDER_HOME* in `scipion.conf` file to the folder where the SPIDER is installed. Additional information about using SPIDER with MPI can be found on a separate [page](How-to-Install-MPI). Unfortunately, at the moment we do not support MPI in our SPIDER wrappers, since it requires a lot of effort to refactor almost all protocols. :(
+Default installation path assumed is `software/em/spider-25.02`, if you want to change it, set *SPIDER_HOME* in `scipion.conf` file to the folder where the SPIDER is installed. Additional information about using SPIDER with MPI can be found on a separate [page](How-to-Install-MPI). Unfortunately, at the moment we do not support MPI in our SPIDER wrappers, since it requires a lot of effort to refactor almost all protocols. :(
 
 To check the installation, simply run one of the following Scipion tests:
 ```
@@ -32,7 +32,7 @@ A complete list of tests can also be seen by executing `scipion test --show --gr
 
 ## Supported versions
 
-In 2018 the plugin was updated to support the latest (at that moment) SPIDER version - 24.03. This required a lot of code refactoring and the support of old SPIDER version 21.03 had to be discontinued. The full changelog since Scipion-1.x is available [here](https://github.com/scipion-em/scipion-em-spider/issues/1).
+In 2018 the plugin was updated to support the latest (at that moment) SPIDER version - 25.02. This required a lot of code refactoring and the support of old SPIDER version 21.03 had to be discontinued. The full changelog since Scipion-1.x is available [here](https://github.com/scipion-em/scipion-em-spider/issues/1).
 
 ## Protocols
 
