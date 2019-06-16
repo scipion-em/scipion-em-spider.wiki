@@ -1,2 +1,7 @@
 * link:Home[Home]
 ** link:How-to-Install-MPI[How to Install MPI support]
+
+** link:SpiderProtAlignAPSR[SpiderProtAlignAPSR]
+** link:SpiderProtAlignPairwise[SpiderProtAlignPairwise]
+** link:SpiderProtCAPCA[SpiderProtCAPCA]
+** link:SpiderProtClassify[SpiderProtClassify]
